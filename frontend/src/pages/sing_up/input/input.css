@@ -1,19 +1,27 @@
 .input-wrapper{
     height: 50px;
-    width: 100%;
+    width: 90%;
     display: flex;
+    align-items: center;
     justify-content: space-around;
     border-bottom: 2px solid white;
 }
 
 input{
-    height: 30%;
+    padding-top: 10px;
+    height: 60%;
+    display: flex;
     width: 80%;
     border-width:0px;
     border:none;
     background: none;
+    color: white;
+    opacity: 10;
+    outline: none;
 }
 
 img{
-    height: 70%;
+    height: 50%;
+    padding-top: 10px;
+    padding-left: 10px;
 }

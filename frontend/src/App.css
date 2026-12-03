@@ -2,5 +2,32 @@
   height: 100vh;
   display: flex;
   justify-content: center;
-  align-items: center;
+  border:none;
+  padding: 30px;
+  align-items: flex-start;
+}
+
+.App{
+  border:none;
+  padding:none;
+}
+
+.topbar{
+  border:none;
+  padding:none;
+  align-items: top;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+html, img {
+  margin: 0;
+  padding: 0;
 }
