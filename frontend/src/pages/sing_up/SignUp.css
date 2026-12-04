@@ -1,11 +1,13 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 .signup-container{
     height: 500px;
+    z-index: 1000;
     width: 450px;
     background-color: #2B4ED6;
     border-radius: 15px;
 }
 .title-wrapper{
+    z-index: 1000;
     color: white;
     text-align: center;
     font-family: Montserrat;
@@ -21,6 +23,7 @@
 }
 .inputs-wrapper{
     display: flex;
+    z-index: 1000;
     flex-direction: column;
     justify-content: space-around;
     border: 2px;
@@ -28,12 +31,14 @@
 }
 
 .button-wrapper{
+    z-index: 1000;
     display:flex;
     justify-content: center;
     align-items: center;
     height: 20%;
 }
 button{
+    z-index: 1000;
     width: 50%;
     height: 50%;
     border: none;

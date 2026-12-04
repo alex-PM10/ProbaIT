@@ -31,3 +31,7 @@ html, img {
   margin: 0;
   padding: 0;
 }
+html, p {
+  margin: 0;
+  padding: 0;
+}

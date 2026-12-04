@@ -13,8 +13,8 @@
        </div>       
         <div className="topbar-buttonsw">
          <button className="topbar-buttons">Search</button>
-         <button className="topbar-buttons">Search</button>
-         <button className="topbar-buttons">Search</button>
+         <button className="topbar-buttons">Login</button>
+         <button className="topbar-buttons">Register</button>
         </div>  
     </div>
     )

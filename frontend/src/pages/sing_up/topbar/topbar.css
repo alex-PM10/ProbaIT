@@ -23,12 +23,12 @@ box-shadow: 5px 5px 5px grey;
     justify-content: center;
     align-items: center;
     height: 100%;
-    border: 2px solid red;
-    padding-right: 50px;
+   
 }
 .topbar-buttons{
-     width: 100px;
-    height: 30px ;
+     width: 120px;
+     margin: 0px 30px 2px 0px;
+    height: 40px ;
     align-items: center;
     border: none;
     color: white;
