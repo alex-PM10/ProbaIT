@@ -31,7 +31,7 @@ export default function SignInPage(){
                 <p>Forgot Password?</p>
             </div>
             <div className="new-account">
-                <p>No account? Press here to sign up</p>
+                <p>No account? Press here to sign up.</p>
             </div>
         </div>
     </div>

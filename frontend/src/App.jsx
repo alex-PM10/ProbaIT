@@ -1,6 +1,8 @@
 import { useState } from 'react'
 import './App.css'
-import SignInPage from './pages/sign_in/SignIn.jsx'
+import Profile from './pages/sign_in/profile/Profile.jsx'
+import Home from './pages/homepage/HomePage.jsx'
+//import SignInPage from './pages/sign_in/SignIn.jsx'
 //import SignUpPage from './pages/sing_up/SignUp.jsx'
 import Topbar from './pages/sing_up/topbar/topbar.jsx'
 import Background from './pages/background/background.jsx'
@@ -16,7 +18,7 @@ function App() {
       <Background />
     </div>
     <div className='container'>
-      <SignInPage />
+      <Profile/>
     </div>
   </div>
   )

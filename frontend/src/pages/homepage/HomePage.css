@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Finger+Paint&display=swap');
+.home-container {
+  width: 100%;
+  background-color: #ffffff;
+  overflow-x: hidden; /* Previne scroll-ul orizontal */
+}
+
+.top-section {
+  position: relative;
+  width: 100%;
+  height: 85vh;
+  min-height: 650px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+.top-logo {
+  position: absolute;
+  top: 90px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+.top-logo img {
+  height: 180px;
+  z-index: 2;
+}
+
+.top-frog {
+  position: absolute;
+  top: 40px;
+  left: 120px;
+  z-index: 1;
+}
+
+.top-frog img {
+  height: 280px;
+}
+
+.top-camera {
+  position: absolute;
+  top: 20px;
+  right: -20px;
+  z-index: 1;
+}
+
+.top-camera img {
+  height: 700px;
+}
+
+.top-frog_2 {
+  position: absolute;
+  bottom: -20px;
+  left: 80px;
+  z-index: 1;
+}
+
+.top-frog_2 img {
+  height: 260px;
+}
+.top-margini {
+  position: absolute;
+  top: 1000px;
+  left: 1000px;
+  z-index: 1;
+}
+.top-margini img {
+  width: 100%;
+  height: auto;
+}
+.top-title {
+  position: absolute;
+  top: 250px;
+  left: 620px;
+  z-index: 2;
+  font-family: 'Finger Paint';
+  font-weight: 700;
+  font-size: 70px;
+  color: black;
+}
+
+.welcome-banner {
+  width: 100%;
+  background-color: #2541d8;
+  color: white;
+  text-align: center;
+  padding: 25px 20px;
+  position: relative;
+  z-index: 3;
+}
+
+.welcome-banner h2 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.bottom-section {
+  position: relative;
+  width: 100%;
+  height: 70vh;
+  min-height: 550px;
+  overflow: hidden;
+}
+
+.bottom-camera {
+  position: absolute;
+  top: 40px;
+  left: 100px;
+  z-index: 1;
+}
+
+.bottom-camera img {
+  height: 500px;
+  transform: scaleX(-1); /* Oglindește camera spre stânga, ca în poză */
+}
+
+.bottom-frog {
+  position: absolute;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-20%);
+  z-index: 1;
+}
+
+.bottom-frog img {
+  height: 280px;
+}
+
+.bottom-frog-2 {
+  position: absolute;
+  bottom: -20px;
+  right: 10px; /* Ușor tăiată pe marginea din dreapta, ca în design */
+  z-index: 1;
+}
+
+.bottom-frog-2 img {
+  height: 500px;
+}
+
+.social-icons {
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 25px;
+  z-index: 2;
+}
+.social-icons img {
+  height: 40px;
+  cursor: pointer;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}

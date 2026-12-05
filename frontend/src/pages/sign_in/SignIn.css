@@ -5,6 +5,7 @@
     width: 450px;
     background-color: #2B4ED6;
     border-radius: 15px;
+    overflow-y: hidden;
 }
 .title-wrapper{
     z-index: 1000;
