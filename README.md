@@ -22,13 +22,13 @@ cd Proba_IT
 Instalare dependinte Backend:
 
 ``` Bash
-cd BACKEND
+cd backend
 npm install
 ```
 Instalare dependinte Frontend:
 
 ``` Bash
-cd FRONTEND/frontend
+cd frontend
 npm install
 ```
 ### 2. Configurare .env
