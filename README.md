@@ -4,7 +4,7 @@ Un website unde peroanele din departamentul de IT isi pot incarca side quest-ril
 ## TEHNOLOCI FOLOSITE
 Am folosit Express, React, MongoDB si Node.js si am folosit JavaScript pentru Backend si pentru Frontend.
 
-- <b>Frontend:</b> am folosit React, Vite, React Router Dom, CSS Modules
+- <b>Frontend:</b> am folosit React,  React Router Dom, CSS Modules
 - <b>Backend:</b> am folosit Expres, si Node.js
 - <b>Baza de date:</b> am folosit MongoDB
 
