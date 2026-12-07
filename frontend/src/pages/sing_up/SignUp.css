@@ -28,6 +28,7 @@
     justify-content: space-around;
     border: 2px;
     height: 50%;
+    margin-left: 30px;
 }
 
 .button-wrapper{
@@ -56,4 +57,60 @@ button{
     vertical-align: middle;
     margin-top: 50px;
     cursor: pointer;
+}
+
+@media (max-width: 1180px) {
+    .signup-container {
+        width: 400px;
+        height: 460px;
+    }
+
+    .title-wrapper {
+        font-size: 21px;
+        margin-top: 35px;
+    }
+
+    .inputs-wrapper {
+        margin-left: 24px;
+    }
+
+    .signup-container button {
+        font-size: 20px;
+        margin-top: 35px;
+    }
+}
+
+@media (max-width: 440px) {
+    .signup-container {
+        width: 90%;
+        max-width: 360px;
+        height: auto;
+        padding: 25px 15px;
+        box-sizing: border-box;
+    }
+
+    .title-wrapper {
+        font-size: 18px;
+        margin-top: 10px;
+        margin-bottom: 20px;
+    }
+
+    .inputs-wrapper {
+        height: auto;
+        margin-left: 0;
+        gap: 12px;
+        align-items: center;
+    }
+
+    .button-wrapper {
+        height: auto;
+        margin-top: 25px;
+    }
+
+    .signup-container button {
+        width: 70%;
+        height: 44px;
+        font-size: 18px;
+        margin-top: 0;
+    }
 }

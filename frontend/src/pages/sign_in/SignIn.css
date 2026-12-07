@@ -7,7 +7,7 @@
     border-radius: 15px;
     overflow-y: hidden;
 }
-.title-wrapper{
+.signin-title-wrapper{
     z-index: 1000;
     color: white;
     text-align: center;
@@ -22,10 +22,9 @@
     vertical-align: middle;
     margin-top: 50px;
 }
-.inputs-wrapper{
+.signin-inputs-wrapper{
     display: flex;
     z-index: 1000;
-    border:solid 2px red ;
     flex-direction: column;
     justify-content: space-around;
     border: 2px;
@@ -33,7 +32,7 @@
     margin-left: 30px;
 }
 
-.button-wrapper{
+.signin-button-wrapper{
     z-index: 1000;
     display:flex;
     justify-content: center;
@@ -67,7 +66,7 @@ button{
     justify-content: center;
     align-items: center;
     position: absolute;
-    bottom: 190px;
+    bottom: 160px;
     color: white;
     font-family: Montserrat;
     font-weight: 700;
@@ -81,7 +80,7 @@ button{
     justify-content: center;
     align-items: center;
     position: absolute;
-    bottom: 150px;
+    bottom: 130px;
     color: white;
     font-family: Montserrat;
     font-weight: 700;
@@ -89,3 +88,76 @@ button{
     font-size: 13px;
 }
 
+@media (max-width: 1180px) {
+    .signup-container {
+        width: 400px;
+        height: 460px;
+    }
+
+    .signin-title-wrapper {
+        font-size: 21px;
+        margin-top: 35px;
+    }
+
+    .signin-inputs-wrapper {
+        margin-left: 24px;
+    }
+
+    .signin-button-wrapper button {
+        font-size: 20px;
+        margin-top: 35px;
+    }
+
+    .forgot-password {
+        bottom: 145px;
+        font-size: 12px;
+    }
+
+    .new-account {
+        bottom: 115px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 440px) {
+    .signup-container {
+        width: 90%;
+        max-width: 360px;
+        height: auto;
+        padding: 25px 15px;
+        box-sizing: border-box;
+    }
+
+    .signin-title-wrapper {
+        font-size: 18px;
+        margin-top: 10px;
+        margin-bottom: 20px;
+    }
+
+    .signin-inputs-wrapper {
+        height: auto;
+        margin-left: 0;
+        gap: 12px;
+        align-items: center;
+    }
+
+    .signin-button-wrapper {
+        height: auto;
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 25px;
+    }
+
+    .signin-button-wrapper button {
+        width: 70%;
+        height: 44px;
+        font-size: 18px;
+        margin-top: 0;
+    }
+
+    .forgot-password,
+    .new-account {
+        position: static;
+        font-size: 12px;
+    }
+}

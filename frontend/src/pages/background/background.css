@@ -26,3 +26,43 @@
   bottom: -150px;
   right: 590px;
 }
+/* TABLETĂ — 1180x1080 */
+@media (max-width: 1180px) {
+  .frog {
+    height: 450px;
+    bottom: -30px;
+    left: 40px;
+  }
+
+  .camera {
+    height: 700px;
+    top: 80px;
+    right: 30px;
+  }
+
+  .frog_2 {
+    height: 280px;
+    bottom: -100px;
+    right: 320px;
+  }
+}
+
+@media (max-width: 440px) {
+  .frog {
+    height: 220px;
+    bottom: -15px;
+    left: -20px;
+  }
+
+  .camera {
+    height: 340px;
+    top: 120px;
+    right: -40px;
+  }
+
+  .frog_2 {
+    height: 150px;
+    bottom: -40px;
+    right: 40px;
+  }
+}

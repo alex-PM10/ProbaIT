@@ -158,3 +158,197 @@ html, body {
   padding: 0;
   width: 100%;
 }
+@media (max-width: 1180px) {
+  .top-section {
+    height: 75vh;
+    min-height: 550px;
+  }
+
+  .top-logo {
+    top: 60px;
+  }
+
+  .top-logo img {
+    height: 140px;
+  }
+
+  .top-title {
+    top: 210px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    text-align: center;
+    font-size: 52px;
+  }
+
+  .top-frog {
+    top: 30px;
+    left: 40px;
+  }
+
+  .top-frog img {
+    height: 200px;
+  }
+
+  .top-camera {
+    top: 40px;
+    right: -40px;
+  }
+
+  .top-camera img {
+    height: 480px;
+  }
+
+  .top-frog_2 {
+    bottom: -15px;
+    left: 30px;
+  }
+
+  .top-frog_2 img {
+    height: 190px;
+  }
+
+  .welcome-banner {
+    padding: 20px 15px;
+  }
+
+  .welcome-banner h2 {
+    font-size: 22px;
+  }
+
+  .bottom-section {
+    height: 60vh;
+    min-height: 450px;
+  }
+
+  .bottom-camera {
+    top: 40px;
+    left: 30px;
+  }
+
+  .bottom-camera img {
+    height: 350px;
+  }
+
+  .bottom-frog {
+    top: 70px;
+  }
+
+  .bottom-frog img {
+    height: 200px;
+  }
+
+  .bottom-frog-2 img {
+    height: 350px;
+  }
+
+  .social-icons {
+    gap: 20px;
+  }
+
+  .social-icons img {
+    height: 34px;
+  }
+}
+
+@media (max-width: 440px) {
+  .top-section {
+    height: 60vh;
+    min-height: 420px;
+  }
+
+  .top-logo {
+    top: 35px;
+  }
+
+  .top-logo img {
+    height: 95px;
+  }
+
+  .top-title {
+    top: 145px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    text-align: center;
+    font-size: 32px;
+  }
+
+  .top-frog {
+    top: 20px;
+    left: -15px;
+  }
+
+  .top-frog img {
+    height: 110px;
+  }
+
+  .top-camera {
+    top: 120px;
+    right: -45px;
+  }
+
+  .top-camera img {
+    height: 240px;
+  }
+
+  .top-frog_2 {
+    bottom: -10px;
+    left: -10px;
+  }
+
+  .top-frog_2 img {
+    height: 115px;
+  }
+
+  .welcome-banner {
+    padding: 16px 12px;
+    box-sizing: border-box;
+  }
+
+  .welcome-banner h2 {
+    font-size: 16px;
+  }
+
+  .bottom-section {
+    height: 50vh;
+    min-height: 360px;
+  }
+
+  .bottom-camera {
+    top: 30px;
+    left: -25px;
+  }
+
+  .bottom-camera img {
+    height: 190px;
+  }
+
+  .bottom-frog {
+    top: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .bottom-frog img {
+    height: 120px;
+  }
+
+  .bottom-frog-2 {
+    bottom: 20px;
+    right: -20px;
+  }
+
+  .bottom-frog-2 img {
+    height: 190px;
+  }
+
+  .social-icons {
+    bottom: 18px;
+    gap: 16px;
+  }
+
+  .social-icons img {
+    height: 28px;
+  }
+}

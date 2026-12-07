@@ -1,0 +1,278 @@
+.search-page {
+  width: 92%;
+  max-width: 1300px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 35px;
+  position: relative;
+  z-index: 2;
+}
+
+.main-search-bar {
+  width: 100%;
+  max-width: 520px;
+  background-color: #d9d9d9;
+  border: 1.5px solid #555;
+  border-radius: 30px;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.main-search-bar input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: #222;
+}
+
+.search-icon-img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+
+.search-columns {
+  width: 100%;
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+}
+
+
+.vlogs-it-container {
+  flex: 2;
+  background-color: #2541d8;
+  border-radius: 20px;
+  padding: 25px 30px;
+  color: white;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  height: 580px;
+  box-sizing: border-box;
+}
+
+.vlogs-it-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.container-title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+/* Caseta FILTER BY TAGS */
+.filter-tags-box {
+  background-color: #5b82e8;
+  padding: 10px 16px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.filter-tags-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.filter-tags-input {
+  background-color: #4a4a4a;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  padding: 5px 14px;
+  font-size: 13px;
+  outline: none;
+  width: 140px;
+  text-align: center;
+}
+
+.filter-tags-input::placeholder {
+  color: #ccc;
+}
+
+/* Zona cu scroll din VLOGURI IT */
+.vlogs-scroll-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+/* Container dreapta: MOST LIKED */
+.most-liked-container {
+  flex: 1;
+  background-color: #0b4d71;
+  border-radius: 20px;
+  padding: 25px 25px;
+  color: white;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  height: 580px;
+  box-sizing: border-box;
+}
+
+.most-liked-container .container-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Zona cu scroll din MOST LIKED */
+.most-liked-scroll-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+/* ==================== CARD VIDEOCLIP ==================== */
+.search-vlog-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.search-thumbnail {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: #111;
+  cursor: pointer;
+}
+
+.search-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.play-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 40px;
+  color: rgba(0, 0, 0, 0.75);
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.6);
+}
+
+.vlog-info-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.search-vlog-title {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.vlog-likes {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.like-icon-img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.search-vlog-views {
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+.vlog-tags-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.tags-label {
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+.tag-pill {
+  background-color: #4a4a4a;
+  color: white;
+  font-size: 11px;
+  padding: 3px 10px;
+  border-radius: 12px;
+}
+
+
+.vlogs-scroll-grid::-webkit-scrollbar,
+.most-liked-scroll-list::-webkit-scrollbar {
+  width: 7px;
+}
+
+.vlogs-scroll-grid::-webkit-scrollbar-track,
+.most-liked-scroll-list::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.vlogs-scroll-grid::-webkit-scrollbar-thumb,
+.most-liked-scroll-list::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.45);
+  border-radius: 10px;
+}
+
+.vlogs-scroll-grid::-webkit-scrollbar-thumb:hover,
+.most-liked-scroll-list::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.7);
+}
+
+@media (max-width: 950px) {
+  .search-columns {
+    flex-direction: column;
+  }
+
+  .vlogs-it-container,
+  .most-liked-container {
+    width: 100%;
+    height: 500px;
+  }
+}
+
+@media (max-width: 600px) {
+  .vlogs-scroll-grid {
+    grid-template-columns: 1fr;
+  }
+}

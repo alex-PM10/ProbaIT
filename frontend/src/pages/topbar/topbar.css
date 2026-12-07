@@ -47,3 +47,55 @@ box-shadow: 5px 5px 5px grey;
 .topbar-buttons:hover{
     border: 2px solid white;
 }
+
+@media (max-width: 1180px) {
+    .topbar-container {
+        height: 70px;
+        padding: 0 15px;
+    }
+
+    .topbar-wrapper img {
+        max-height: 45px;
+    }
+
+    .topbar-buttonsw {
+        gap: 12px;
+    }
+
+    .topbar-buttons {
+        min-width: 95px;
+        height: 36px;
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 440px) {
+    .topbar-container {
+        height: auto;
+        flex-direction: column;
+        padding: 10px 8px;
+        gap: 8px;
+        border-radius: 0 0 14px 14px;
+    }
+
+    .topbar-wrapper {
+        justify-content: center;
+    }
+
+    .topbar-wrapper img {
+        max-height: 34px;
+    }
+
+    .topbar-buttonsw {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .topbar-buttons {
+        min-width: auto;
+        height: auto;
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+}
